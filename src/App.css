@@ -1,0 +1,119 @@
+/* src/App.css */
+
+/* General Body Styling */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f4f9;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  color: black; /* Ensures base text is black */
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+/* Login Card Styling */
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: #333;
+}
+
+/* Input Fields */
+input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #fff;
+  color: black; /* Input text black */
+}
+
+/* Buttons */
+button {
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Dashboard Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logout {
+  background: #dc3545;
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.logout:hover {
+  background: #a71d2a;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: #333;
+}
+
+th {
+  padding: 15px;
+  text-align: left;
+  color: white; /* Headers remain white for contrast */
+  font-weight: 600;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: black !important; /* Forces table data to be BLACK */
+  font-size: 15px;
+}
+
+tr:hover {
+  background-color: #f8f9fa; /* Light gray hover effect */
+}
